@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Deletes the old files in the specified directories.
 
 #### Params
-
 - **Object** `options`: The options object containing:
     - `directoryPaths` (Array): An array of directory paths to scan for old files. Default is `[]`.
     - `age` (Number): The age in seconds that a file must be older than to be deleted. Default is `604800` (7 days).
